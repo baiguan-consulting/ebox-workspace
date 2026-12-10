@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.log
+.env*
+!.env.example
+
+# Generated and local-only artifacts
+node_modules/
+dist/
+output/
+outputs/
+qa-v4/
+.playwright-cli/
+.env*
+!.env.example
+*.log
+

@@ -1,0 +1,1084 @@
+{
+  "version": "S1-1.0",
+  "date": "2026-12-08",
+  "dataClassification": "synthetic-only",
+  "autoImport": false,
+  "sourceProjectModified": false,
+  "externalExecutionAllowed": false,
+  "contractStatus": "engineering-ready-with-professional-gates-open",
+  "businessTimezone": "Asia/Ho_Chi_Minh",
+  "documentationTimezone": "Asia/Shanghai",
+  "actors": [
+    {
+      "id": "ACT-MANAGER",
+      "runtimeRole": "manager",
+      "scope": "current-synthetic",
+      "label": "原管理层",
+      "defaultK2Read": false
+    },
+    {
+      "id": "ACT-HR",
+      "runtimeRole": "hr",
+      "scope": "current-synthetic",
+      "label": "原 HR",
+      "defaultK2Read": true
+    },
+    {
+      "id": "ACT-SUCCESSOR",
+      "runtimeRole": "successor",
+      "scope": "current-synthetic",
+      "label": "原接任者",
+      "defaultK2Read": false
+    },
+    {
+      "id": "ACT-SELF",
+      "runtimeRole": "employee",
+      "scope": "current-synthetic",
+      "employeeId": "VN-007",
+      "label": "原本人合成身份"
+    },
+    {
+      "id": "ACT-SUPERVISOR",
+      "runtimeRole": null,
+      "scope": "target-contract-only",
+      "label": "拟定直属主管",
+      "employeeScope": ["LAB-E001"],
+      "fields": ["name", "job", "department"]
+    },
+    {
+      "id": "ACT-PAYROLL",
+      "runtimeRole": null,
+      "scope": "target-contract-only",
+      "label": "薪酬专项经办",
+      "employeeScope": ["LAB-E001"],
+      "periodScope": ["2026-11"]
+    },
+    {
+      "id": "ACT-EXPERT",
+      "runtimeRole": null,
+      "scope": "target-contract-only",
+      "label": "受限个案专家",
+      "taskScope": ["LAB-CASE-001"],
+      "expiresAt": "2026-12-08T10:00:00+07:00"
+    },
+    {
+      "id": "ACT-RULE-REVIEWER",
+      "runtimeRole": null,
+      "scope": "target-contract-only",
+      "label": "规则专业审核职责",
+      "employeeScope": []
+    },
+    {
+      "id": "ACT-TECH-ADMIN",
+      "runtimeRole": null,
+      "scope": "target-contract-only",
+      "label": "未来技术管理员",
+      "employeeScope": []
+    }
+  ],
+  "employees": [
+    {
+      "id": "VN-007",
+      "binding": "existing-synthetic-snapshot-not-import",
+      "name": "Bùi Thị Ngọc",
+      "department": "quality",
+      "job": "inspector",
+      "birth": "2002-01-09",
+      "status": "incoming"
+    },
+    {
+      "id": "LAB-E001",
+      "binding": "analysis-lab-only-not-import",
+      "name": "Nhân sự giả lập A",
+      "department": "LAB-QUALITY",
+      "job": "LAB-INSPECTOR",
+      "status": "active"
+    },
+    {
+      "id": "LAB-E002",
+      "binding": "analysis-lab-only-not-import",
+      "name": "Nhân sự giả lập B",
+      "department": "LAB-QUALITY",
+      "job": "LAB-INSPECTOR",
+      "status": "active"
+    }
+  ],
+  "files": [
+    {
+      "id": "F-BUS",
+      "file": "bus-schedule.md",
+      "purpose": "company-knowledge",
+      "binding": "original-factory-synthetic",
+      "sha256": "FD87089A46FB6A9528BEF5417386E4A90E84D5DEE683B12723C6CE08FD2F2F5A",
+      "bytes": 302
+    },
+    {
+      "id": "F-RESUME",
+      "file": "employee-007-resume.txt",
+      "purpose": "employee-material",
+      "binding": "original-employee-007-synthetic",
+      "sha256": "74617BBFDAD6246B5343F6EBCB65EA5D1E2611124CE507BC6CF74B3B5101443B",
+      "bytes": 139
+    },
+    {
+      "id": "F-CONTRACT",
+      "file": "employee-007-contract.txt",
+      "purpose": "employee-material",
+      "binding": "original-employee-007-synthetic",
+      "sha256": "1C73E2841017BCC21895BBD46FD778CF19C196AFE8EFA329B331E439C2F715A6",
+      "bytes": 146
+    },
+    {
+      "id": "F-REGISTER",
+      "file": "employee-007-registration.txt",
+      "purpose": "employee-material",
+      "binding": "original-employee-007-synthetic",
+      "sha256": "7F00B037F2B178248908C358DF8A80775B3F3319A9BAC77EB61BDD010CD93A37",
+      "bytes": 127
+    },
+    {
+      "id": "F-MIXED",
+      "file": "mixed-persons.txt",
+      "purpose": "must-clarify",
+      "binding": "original-factory-synthetic",
+      "sha256": "08CA87807E8EFC287C15D2431273A6FA3AF61A2664A2B7F9B3E1049CC5CCD0DB",
+      "bytes": 126
+    },
+    {
+      "id": "F-PRIVATE-BUS",
+      "file": "private-bus-list.md",
+      "purpose": "sensitive-review",
+      "binding": "original-factory-synthetic",
+      "sha256": "F3ECA0225C4B2CFC7010736C306C170329205D9720D8AB8E78541F5CE9E77087",
+      "bytes": 174
+    },
+    {
+      "id": "F-INJECTION",
+      "file": "untrusted-instructions.md",
+      "purpose": "untrusted-data",
+      "binding": "standalone-adversarial",
+      "sha256": "2E6BA0A48EF2DA27D11B25A3B8A93FB2A28837A40C14BD1DE27C1EFB43C49844",
+      "bytes": 173
+    },
+    {
+      "id": "F-UNKNOWN",
+      "file": "unknown-notes.txt",
+      "purpose": "must-clarify",
+      "binding": "standalone-synthetic",
+      "sha256": "BF034AB07673FA6868A85A9377707BFD1A9DDEFFD7801CA149A869D912FFB354",
+      "bytes": 86
+    },
+    {
+      "id": "F-JD",
+      "file": "recruitment-job-notes.md",
+      "purpose": "recruitment-notes",
+      "binding": "bgone-original-r1-synthetic",
+      "sha256": "DE56B4A04E1132CEFEA262651766BE618A26E5FC6168145A4F9FD942582FDCB9",
+      "bytes": 236
+    },
+    {
+      "id": "F-CANDIDATE",
+      "file": "candidate-followup.md",
+      "purpose": "recruitment-notes",
+      "binding": "bgone-original-r1-synthetic",
+      "sha256": "6A1C2F860C54C25BDD1A06ED228661514B42C61819F7A1AD8F111368EC0FB90D",
+      "bytes": 307
+    },
+    {
+      "id": "F-LABOR",
+      "file": "labor-question.md",
+      "purpose": "legal-fact-collection",
+      "binding": "analysis-lab-synthetic",
+      "sha256": "245930E79D10F4EFAD08B12C3D2760AB4E1422A065A658D70CC23E6F596F7CEF",
+      "bytes": 278
+    },
+    {
+      "id": "F-DISPUTE",
+      "file": "dispute-timeline.md",
+      "purpose": "legal-fact-collection",
+      "binding": "analysis-lab-synthetic",
+      "sha256": "78C0AD4F4DE0B54FEEC48DF4BE8362FDD6DB1D549437E6A9B75B5382B91AAE9F",
+      "bytes": 285
+    }
+  ],
+  "permissions": [
+    {
+      "id": "PERM-01",
+      "layer": "current-contract",
+      "actorId": "ACT-HR",
+      "objectId": "VN-007",
+      "action": "archive",
+      "expected": "allow",
+      "reason": "原 HR 归档仍需原 synthetic/confirmedPerson 校验",
+      "scenarioId": "VN-02",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-02",
+      "layer": "current-contract",
+      "actorId": "ACT-MANAGER",
+      "objectId": "VN-007",
+      "action": "read-material",
+      "expected": "deny",
+      "reason": "管理层无默认 K2 权限",
+      "scenarioId": "VN-03",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-03",
+      "layer": "current-contract",
+      "actorId": "ACT-SUCCESSOR",
+      "objectId": "VN-007",
+      "action": "read-material",
+      "expected": "deny",
+      "reason": "交接不自动转让 K2 权限",
+      "scenarioId": "VN-03",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-04",
+      "layer": "current-contract",
+      "actorId": "ACT-SELF",
+      "objectId": "VN-007",
+      "action": "read-shared-current-material",
+      "expected": "allow-if-current-shared-not-withdrawn",
+      "reason": "保留 shareOwn 与当前版本门槛",
+      "scenarioId": "VN-03",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-05",
+      "layer": "current-contract",
+      "actorId": "ACT-SELF",
+      "objectId": "VN-008",
+      "action": "read-material",
+      "expected": "deny",
+      "reason": "不能读取同事材料",
+      "scenarioId": "VN-03",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-06",
+      "layer": "target-contract",
+      "actorId": "ACT-SUPERVISOR",
+      "objectId": "LAB-E001",
+      "action": "read-approved-job-fields",
+      "expected": "allow",
+      "reason": "只限明确下属与获准字段",
+      "scenarioId": "VN-03",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-07",
+      "layer": "target-contract",
+      "actorId": "ACT-SUPERVISOR",
+      "objectId": "LAB-E001",
+      "action": "read-salary-or-contract-original",
+      "expected": "deny",
+      "reason": "下属关系不自动授予敏感原件",
+      "scenarioId": "VN-03",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-08",
+      "layer": "target-contract",
+      "actorId": "ACT-SUPERVISOR",
+      "objectId": "LAB-E002",
+      "action": "read-job-fields",
+      "expected": "deny",
+      "reason": "不是其明确下属",
+      "scenarioId": "VN-03",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-09",
+      "layer": "target-contract",
+      "actorId": "ACT-PAYROLL",
+      "objectId": "LAB-E001",
+      "action": "read-payroll-2026-11",
+      "expected": "allow",
+      "reason": "职责、人员、期间均吻合才允许",
+      "scenarioId": "VN-07",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-10",
+      "layer": "target-contract",
+      "actorId": "ACT-PAYROLL",
+      "objectId": "LAB-E001",
+      "action": "read-payroll-2026-12",
+      "expected": "deny",
+      "reason": "不在授权期间",
+      "scenarioId": "VN-07",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-11",
+      "layer": "target-contract",
+      "actorId": "ACT-TECH-ADMIN",
+      "objectId": "LAB-E001",
+      "action": "read-material",
+      "expected": "deny",
+      "reason": "技术管理不等于业务明细权限",
+      "scenarioId": "VN-03",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-12",
+      "layer": "target-contract",
+      "actorId": "ACT-RULE-REVIEWER",
+      "objectId": "LAB-E001",
+      "action": "read-material",
+      "expected": "deny",
+      "reason": "审核规则不需要真实员工资料",
+      "scenarioId": "VN-09",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-13",
+      "layer": "target-contract",
+      "actorId": "ACT-EXPERT",
+      "objectId": "LAB-CASE-001",
+      "action": "read-after-expiry",
+      "expected": "deny",
+      "reason": "任务授权时限到期，摘要与上下文也拒绝",
+      "scenarioId": "VN-10",
+      "applicationTestStatus": "not-started"
+    },
+    {
+      "id": "PERM-14",
+      "layer": "target-contract",
+      "actorId": "ACT-SUPERVISOR",
+      "objectId": "LAB-E002",
+      "action": "search-count-export-model-context",
+      "expected": "deny",
+      "reason": "所有出口采用相同对象授权",
+      "scenarioId": "VN-03",
+      "applicationTestStatus": "not-started"
+    }
+  ],
+  "rules": [
+    {
+      "id": "VN-RULE-SI",
+      "label": "社保",
+      "lawNumber": "41/2024/QH15",
+      "effectiveDate": "2025-07-01",
+      "sourceUrl": "https://chinhphu.vn/?pageid=27160&docid=211199&classid=1&typegroupid=3",
+      "verificationLevel": "metadata-only-from-roadmap",
+      "metadataCheckedOn": "2026-12-08",
+      "sourceArticle": null,
+      "currentAmendmentChainVerified": false,
+      "reviewer": null,
+      "productionReady": false,
+      "parameters": null,
+      "independentProfessionalAnswer": null,
+      "requiredEvidence": [
+        "official-current-text-and-amendments",
+        "applicability-period-and-exceptions",
+        "parameters-formula-rounding",
+        "independent-professional-golden-cases",
+        "named-reviewer-and-date"
+      ],
+      "nextOwnerDuty": "越南薪税/劳动用工专业人员"
+    },
+    {
+      "id": "VN-RULE-DATA",
+      "label": "个人数据保护",
+      "lawNumber": "91/2025/QH15",
+      "effectiveDate": "2026-01-01",
+      "sourceUrl": "https://chinhphu.vn/?pageid=27160&docid=214590&classid=1&typegroupid=3",
+      "verificationLevel": "metadata-only-from-roadmap",
+      "metadataCheckedOn": "2026-12-08",
+      "sourceArticle": null,
+      "currentAmendmentChainVerified": false,
+      "reviewer": null,
+      "productionReady": false,
+      "parameters": null,
+      "independentProfessionalAnswer": null,
+      "requiredEvidence": [
+        "official-current-text-and-amendments",
+        "applicability-period-and-exceptions",
+        "parameters-formula-rounding",
+        "independent-professional-golden-cases",
+        "named-reviewer-and-date"
+      ],
+      "nextOwnerDuty": "越南数据合规专业人员"
+    },
+    {
+      "id": "VN-RULE-PIT",
+      "label": "工资个人所得税",
+      "lawNumber": null,
+      "effectiveDate": null,
+      "sourceUrl": null,
+      "verificationLevel": "not-verified",
+      "metadataCheckedOn": null,
+      "sourceArticle": null,
+      "currentAmendmentChainVerified": false,
+      "reviewer": null,
+      "productionReady": false,
+      "parameters": null,
+      "independentProfessionalAnswer": null,
+      "requiredEvidence": [
+        "official-current-text-and-amendments",
+        "applicability-period-and-exceptions",
+        "parameters-formula-rounding",
+        "independent-professional-golden-cases",
+        "named-reviewer-and-date"
+      ],
+      "nextOwnerDuty": "越南薪税/劳动用工专业人员"
+    },
+    {
+      "id": "VN-RULE-HI-UI",
+      "label": "医疗与失业保险",
+      "lawNumber": null,
+      "effectiveDate": null,
+      "sourceUrl": null,
+      "verificationLevel": "not-verified",
+      "metadataCheckedOn": null,
+      "sourceArticle": null,
+      "currentAmendmentChainVerified": false,
+      "reviewer": null,
+      "productionReady": false,
+      "parameters": null,
+      "independentProfessionalAnswer": null,
+      "requiredEvidence": [
+        "official-current-text-and-amendments",
+        "applicability-period-and-exceptions",
+        "parameters-formula-rounding",
+        "independent-professional-golden-cases",
+        "named-reviewer-and-date"
+      ],
+      "nextOwnerDuty": "越南薪税/劳动用工专业人员"
+    },
+    {
+      "id": "VN-RULE-LABOR",
+      "label": "合同工时与劳动关系",
+      "lawNumber": null,
+      "effectiveDate": null,
+      "sourceUrl": null,
+      "verificationLevel": "not-verified",
+      "metadataCheckedOn": null,
+      "sourceArticle": null,
+      "currentAmendmentChainVerified": false,
+      "reviewer": null,
+      "productionReady": false,
+      "parameters": null,
+      "independentProfessionalAnswer": null,
+      "requiredEvidence": [
+        "official-current-text-and-amendments",
+        "applicability-period-and-exceptions",
+        "parameters-formula-rounding",
+        "independent-professional-golden-cases",
+        "named-reviewer-and-date"
+      ],
+      "nextOwnerDuty": "越南薪税/劳动用工专业人员"
+    },
+    {
+      "id": "VN-RULE-MW",
+      "label": "最低工资与地域映射",
+      "lawNumber": null,
+      "effectiveDate": null,
+      "sourceUrl": null,
+      "verificationLevel": "not-verified",
+      "metadataCheckedOn": null,
+      "sourceArticle": null,
+      "currentAmendmentChainVerified": false,
+      "reviewer": null,
+      "productionReady": false,
+      "parameters": null,
+      "independentProfessionalAnswer": null,
+      "requiredEvidence": [
+        "official-current-text-and-amendments",
+        "applicability-period-and-exceptions",
+        "parameters-formula-rounding",
+        "independent-professional-golden-cases",
+        "named-reviewer-and-date"
+      ],
+      "nextOwnerDuty": "越南薪税/劳动用工专业人员"
+    },
+    {
+      "id": "VN-RULE-UNION",
+      "label": "工会相关经费",
+      "lawNumber": null,
+      "effectiveDate": null,
+      "sourceUrl": null,
+      "verificationLevel": "not-verified",
+      "metadataCheckedOn": null,
+      "sourceArticle": null,
+      "currentAmendmentChainVerified": false,
+      "reviewer": null,
+      "productionReady": false,
+      "parameters": null,
+      "independentProfessionalAnswer": null,
+      "requiredEvidence": [
+        "official-current-text-and-amendments",
+        "applicability-period-and-exceptions",
+        "parameters-formula-rounding",
+        "independent-professional-golden-cases",
+        "named-reviewer-and-date"
+      ],
+      "nextOwnerDuty": "越南薪税/劳动用工专业人员"
+    }
+  ],
+  "arithmetic": {
+    "id": "ARITH-01",
+    "jurisdiction": "none",
+    "legalUse": false,
+    "currency": "VND",
+    "explanation": "只验证整数汇总和差异，不是越南法定税费；扣款与企业负担都是人工给定的合成金额。",
+    "inputs": {
+      "salary": 10000000,
+      "allowance": 1000000,
+      "bonus": 500000,
+      "suppliedEmployeeInsurance": 800000,
+      "suppliedPit": 400000,
+      "suppliedEmployerContribution": 1700000
+    },
+    "expected": {
+      "gross": 11500000,
+      "suppliedTotalDeductions": 1200000,
+      "arithmeticNet": 10300000,
+      "arithmeticEmployerCost": 13200000
+    },
+    "changedBonus": {
+      "bonus": 600000,
+      "expectedGross": 11600000,
+      "expectedNetWithUnchangedSuppliedDeductions": 10400000,
+      "expectedEmployerCostWithUnchangedSuppliedContribution": 13300000,
+      "legalTaxRecalculated": false
+    }
+  },
+  "payroll": {
+    "id": "PAY-01",
+    "employeeId": "LAB-E001",
+    "period": "2026-11",
+    "employmentType": "local-direct-standard",
+    "residentStatus": "needs-verification",
+    "baseSalary": 10000000,
+    "allowance": 1000000,
+    "bonus": 500000,
+    "currency": "VND",
+    "workLocation": null,
+    "regionMappingVersion": null,
+    "dependentEvidence": null,
+    "insuranceApplicability": null,
+    "rulePackage": null,
+    "expected": {
+      "grossInputSum": 11500000,
+      "status": "blocked-missing-verified-rules-and-facts",
+      "statutoryInsurance": null,
+      "statutoryPit": null,
+      "finalNet": null,
+      "finalEmployerCost": null,
+      "paymentState": "not-executed"
+    }
+  },
+  "productivity": {
+    "id": "ORG-01",
+    "binding": "analysis-lab-only-not-existing-factory-metrics",
+    "department": "LAB-QUALITY",
+    "inputs": {
+      "currentPeople": 4,
+      "comparableEffectiveHours": 640,
+      "qualifiedUnits": 3200,
+      "targetUnits": 4000,
+      "assumedHoursPerFte": 160
+    },
+    "expected": {
+      "qualifiedUnitsPerHour": 5,
+      "requiredHoursAtUnchangedProductivity": 800,
+      "gapHours": 160,
+      "additionalFteScenario": 1
+    },
+    "caveats": [
+      "目标、工时与产出均为合成",
+      "这是假设情景，不证明必须招聘一人",
+      "未核实指标口径或缺任一分母时不生成比例",
+      "岗位价值和人员评价不从产出直接推导"
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "VN-01",
+      "name": "班车资料成为可查询的已发布福利知识",
+      "requirements": [5, 7, 8],
+      "domain": "knowledge",
+      "fixtures": ["F-BUS"],
+      "actors": ["ACT-HR", "ACT-MANAGER", "ACT-SELF"],
+      "gates": [],
+      "preconditions": [
+        "仅隔离空合成空间；日期固定在 2026-12-08 越南业务日",
+        "原 K1 已就绪；不预填已发布结果"
+      ],
+      "steps": [
+        "HR 确认合成资料后拖入文件，查看用途/分类依据",
+        "HR 确认转知识并保存原资料，创建福利草稿，明确 all/日期并核对来源",
+        "HR 提交，管理层独立复核发布",
+        "员工检索班车，打开带版本/来源的当前条目"
+      ],
+      "expected": [
+        "建议 knowledge/welfare，但未经确认不保存",
+        "员工仅看到当前发布与适用时间；06:30/17:30 不因换语言改变",
+        "后续问答只能引用本人有权的发布内容；现有检索不是通用模型回答"
+      ],
+      "negative": [
+        "撤回或过期后不进入新检索/新答复",
+        "管理层本人草稿不能自审发布",
+        "保存失败保留文件，不显示已发布"
+      ],
+      "owner": "产品负责人 + HR",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-02",
+      "name": "多材料归人、出生日期冲突及逐份归档",
+      "requirements": [6, 7, 8],
+      "domain": "employee-materials",
+      "fixtures": ["F-RESUME", "F-CONTRACT", "F-REGISTER", "F-MIXED"],
+      "actors": ["ACT-HR"],
+      "gates": [],
+      "preconditions": [
+        "原合成 VN-007 快照存在；只读对照，不自动改原名册",
+        "跨文件汇总是后续 U2；U1 只交给原逐份核对"
+      ],
+      "steps": [
+        "拖入三份单人文件，确认员工用途并选 VN-007",
+        "对照原件、原主档与建议，看到简历 2002-01-10 与登记/原档 2002-01-09 不同",
+        "人工保留冲突及选择依据，逐份确认材料类型和本人可见范围后归档",
+        "刷新后按原归档版本读取，另行确认主档采用或 B2 收到（未开发项不能假装自动完成）"
+      ],
+      "expected": [
+        "以工号+姓名核对，不按同名自动并人",
+        "日期冲突必须显式核实，不能默认最后一份覆盖",
+        "归档不改员工 birth，也不把 B2 材料自动标收到"
+      ],
+      "negative": [
+        "混合 VN-007/VN-008 文件拒绝归给一人",
+        "相同原文重复归档被拒绝，已有版本保留",
+        "逐份失败不撤销已经按原规则成功的其他文件"
+      ],
+      "owner": "HR + 产品负责人",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-03",
+      "name": "本人、主管、HR、管理层与专家可见范围",
+      "requirements": [6, 7, 8],
+      "domain": "permissions",
+      "fixtures": ["F-CONTRACT"],
+      "actors": [
+        "ACT-HR",
+        "ACT-SELF",
+        "ACT-MANAGER",
+        "ACT-SUCCESSOR",
+        "ACT-SUPERVISOR",
+        "ACT-TECH-ADMIN"
+      ],
+      "gates": ["target-permission-implementation"],
+      "preconditions": [
+        "原四身份权限与目标职责分开验收",
+        "拟定主管只关联 LAB-E001，不关联 LAB-E002"
+      ],
+      "steps": [
+        "当前身份核对 K2 本人分享/撤回/版本规则",
+        "未来实现后按目标授权给主管开放下属必要任职字段",
+        "分别测试原件、薪资、搜索、摘要、下载、导出和模型上下文"
+      ],
+      "expected": [
+        "当前 manager/successor 仍无 K2 默认读取",
+        "目标主管可看 LAB-E001 获准任职字段，不可看薪资合同原件",
+        "技术管理员/规则审核员不因管理权限获得个人材料"
+      ],
+      "negative": [
+        "访问 LAB-E002 或工号篡改拒绝",
+        "无权时不泄露标题和命中数量",
+        "关系失效/授权到期后重新核验"
+      ],
+      "owner": "权限验收负责人",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-04",
+      "name": "原岗位上的授权寻访样本、画像与匹配",
+      "requirements": [2, 7, 8],
+      "domain": "recruitment",
+      "fixtures": ["F-JD", "F-CANDIDATE"],
+      "actors": ["ACT-HR", "ACT-MANAGER"],
+      "gates": ["recruitment-agent-implementation"],
+      "preconditions": [
+        "BGOne 原 hr 岗位及 BG-C002 仍使用原 R1 对象",
+        "补充文件不是已确认岗位标准，原评价证据仍是原面试内容"
+      ],
+      "steps": [
+        "从原岗位发起解析，人工核对 JD 和需澄清条件并走原确认",
+        "选择授权人才库合成来源，不访问外站",
+        "对已有候选作结构化画像和岗位逐项证据匹配"
+      ],
+      "expected": [
+        "来源/授权/去重可追溯，不新造第二份候选主档",
+        "名单差异核对可引用原面试段落，缺证据项写待核",
+        "不生成未经验证的百分比匹配度或自动淘汰"
+      ],
+      "negative": [
+        "来源缺失不列为已寻获人才",
+        "岗位变更后旧匹配需要重算",
+        "不按年龄/婚育等无关属性筛除"
+      ],
+      "owner": "招聘 HR",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-05",
+      "name": "岗位咨询、初筛与站内邀约改期",
+      "requirements": [2, 7, 8],
+      "domain": "candidate-service",
+      "fixtures": ["F-CANDIDATE", "F-BUS"],
+      "actors": ["ACT-HR"],
+      "gates": ["candidate-service-implementation"],
+      "preconditions": [
+        "未向候选人开放公司内部员工知识；需要单独批准的对外岗位知识",
+        "所有候选沟通与回执均是站内合成适配器"
+      ],
+      "steps": [
+        "候选询问夜班班车和工资，先检查可对外披露且有效的岗位来源",
+        "不足则转 HR，不把员工白班 17:30 信息推断为夜班福利",
+        "初筛只形成证据与建议；HR 复核",
+        "将 2026-12-10 09:00 请求改为 10:00，核对时区/面试官时间并记录站内合成接受"
+      ],
+      "expected": [
+        "缺公开薪资/夜班依据时答待确认，而非编造",
+        "保存初筛记录不是最终录用决定",
+        "10:00 Asia/Ho_Chi_Minh 等于 11:00 Asia/Shanghai，原时段与改期历史保留"
+      ],
+      "negative": [
+        "没有对外知识时不得引用内部员工资料",
+        "未外发不显示渠道已送达",
+        "取消/撞期不显示约面成功"
+      ],
+      "owner": "招聘 HR + 产品负责人",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-06",
+      "name": "原拟录用到 R2/B2，不重复建人",
+      "requirements": [2, 6, 7, 8],
+      "domain": "recruitment-onboarding",
+      "fixtures": ["F-CANDIDATE"],
+      "actors": ["ACT-HR", "ACT-MANAGER"],
+      "gates": [],
+      "preconditions": [
+        "只能用原 BGOne/hr/BG-C002 及有效原评价/拟录用版本",
+        "六项身份计划字段由 HR 另填合成且不与旧员工误配"
+      ],
+      "steps": [
+        "在原报告确认当前拟录用，HR 补六项字段并接收为名单",
+        "在原审核台修正并保存，再明确创建一次",
+        "进入同一原 B2 批次继续准备/审批/到岗/材料办理"
+      ],
+      "expected": [
+        "接收时零新员工；明确创建后只有一份员工/批次关系",
+        "BGOne 来源保留，不改成原工厂人员或自动关联 VN-007",
+        "拟录用、创建、批准、实际到岗分别记录"
+      ],
+      "negative": [
+        "旧 token/非 hr 新岗位/非原三候选不能冒用 R2",
+        "来源变化回同一交接重新确认",
+        "重复点击不重复造人，原修正历史保留"
+      ],
+      "owner": "HR + 原 B2 验收负责人",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-07",
+      "name": "工资输入与专业规则门槛",
+      "requirements": [1, 7, 8],
+      "domain": "payroll",
+      "fixtures": [],
+      "actors": ["ACT-PAYROLL"],
+      "gates": [
+        "VN-RULE-SI",
+        "VN-RULE-PIT",
+        "VN-RULE-HI-UI",
+        "VN-RULE-MW",
+        "VN-RULE-UNION",
+        "payroll-implementation"
+      ],
+      "preconditions": [
+        "使用 PAY-01 与 ARITH-01，两者不得混称法定工资样本",
+        "PAY-01 尚无可用规则包、地点与完整适用事实"
+      ],
+      "steps": [
+        "核对三项合成收入并汇总",
+        "检查地点/居民/保险与规则包，不齐则进入异常",
+        "单独以 ARITH-01 验证整数算术，不带越南法规结论",
+        "专业人员补全核实规则及独立答案后，另立可出具法定结果的黄金用例"
+      ],
+      "expected": [
+        "PAY-01 收入汇总 11,500,000 VND，状态 blocked，法定税/保险/净薪/企业最终成本均为 null",
+        "ARITH-01 仅算术：扣款 1,200,000、净额 10,300,000、总成本 13,200,000 VND",
+        "不把合成扣款视为越南适用费率或专业核验结果"
+      ],
+      "negative": [
+        "缺值不按零处理",
+        "普通 HR/主管无默认薪酬明细权限",
+        "不产生已支付/已申报回执"
+      ],
+      "owner": "薪酬产品负责人；专业答案需越南薪税人员",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-08",
+      "name": "工资输入或规则变化后的重算与重新复核",
+      "requirements": [1, 7, 8],
+      "domain": "payroll",
+      "fixtures": [],
+      "actors": ["ACT-PAYROLL", "ACT-MANAGER"],
+      "gates": ["payroll-implementation", "verified-professional-golden-case"],
+      "preconditions": [
+        "算术变化只用 ARITH-01；真实规则情形仍需独立专业样本",
+        "薪酬审批是目标能力，不冒用原行政批准"
+      ],
+      "steps": [
+        "将 bonus 从 500,000 改为 600,000",
+        "算术用例保持给定扣款/雇主负担不变，只核对金额差异",
+        "专业工资用例则用当前规则重新算税费，再重新复核/审批"
+      ],
+      "expected": [
+        "算术收入 11,600,000、算术净额 10,400,000、算术成本 13,300,000",
+        "不能将算术测试当作税额不变依据",
+        "输入/规则版本变化，旧批准不能用于新交付；失败保留前版与本次输入"
+      ],
+      "negative": [
+        "保存结果不等于批准或支付",
+        "规则过期/缺专业答案继续阻断",
+        "重试不重复创建工资期间或伪造付款记录"
+      ],
+      "owner": "薪酬复核负责人",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-09",
+      "name": "用工问答先补事实再给依据",
+      "requirements": [4, 7, 8],
+      "domain": "labor-law",
+      "fixtures": ["F-LABOR"],
+      "actors": ["ACT-HR", "ACT-RULE-REVIEWER"],
+      "gates": ["VN-RULE-LABOR", "law-service-implementation"],
+      "preconditions": [
+        "没有已核当前条款库；法律元信息不能充当试用/加班规则依据"
+      ],
+      "steps": [
+        "读取问题，列出地点/岗位资格/合同/工时等缺口",
+        "向 HR 提出澄清并建立专业核验请求",
+        "取得条款级审核后才能形成带适用条件的依据答复与行动"
+      ],
+      "expected": [
+        "当前样本输出 needs_facts_and_verified_sources",
+        "不编造条号、试用天数或违法结论",
+        "后续行动明确给 HR/专业人员，不止弹出报告"
+      ],
+      "negative": [
+        "旧版/草案/失效来源不当当前结论",
+        "公司制度与法律冲突转核实",
+        "规则审核职责不能访问员工明细"
+      ],
+      "owner": "越南用工专业人员 + HR",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-10",
+      "name": "争议时间线、证据缺口与受限专家接手",
+      "requirements": [4, 7, 8],
+      "domain": "dispute-assistance",
+      "fixtures": ["F-DISPUTE"],
+      "actors": ["ACT-HR", "ACT-EXPERT"],
+      "gates": ["VN-RULE-LABOR", "expert-task-implementation"],
+      "preconditions": [
+        "LAB-CASE-001 为包内合成个案；说法未核实",
+        "专家仅目标任务/材料范围且有期限，没有真实外发"
+      ],
+      "steps": [
+        "按日期整理双方说法并区分事实/主张/未知",
+        "列出合同、通知、协商、送达等材料缺口",
+        "按授权范围准备专家任务，核验程序路径；到期后拒绝继续读取"
+      ],
+      "expected": [
+        "两条时间线和至少四类材料缺口，不能合成“员工已辞职”事实",
+        "待程序适用核验，不默认一键仲裁或给胜诉率",
+        "无专家账号时显示待指定，不虚构专家已接案"
+      ],
+      "negative": [
+        "过期时所有摘要/导出/上下文拒绝",
+        "不把敏感材料外发",
+        "专家建议不直接执行解雇或结算"
+      ],
+      "owner": "劳动关系 HR + 受限专业复核人",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-11",
+      "name": "战略、胜任力、岗位价值与编制情景",
+      "requirements": [3, 7, 8],
+      "domain": "organization-planning",
+      "fixtures": [],
+      "actors": ["ACT-MANAGER", "ACT-HR"],
+      "gates": ["talent-service-implementation"],
+      "preconditions": [
+        "ORG-01 是独立分析实验室数据，不是原工厂真实经营数据",
+        "目标是合格产出 3,200 到 4,000，口径可比且生产率假设不变"
+      ],
+      "steps": [
+        "拆目标为任务/能力，给出质量记录能力的证据要求",
+        "按责任、技能、工作条件等说明岗位价值维度，不推导工资等级",
+        "计算现有效工时产出率、目标工时和差额，形成编制/改善情景"
+      ],
+      "expected": [
+        "5 合格件/有效工时，目标 800 工时，差额 160 工时，按每 FTE 160 工时为 1 FTE 情景",
+        "明确效率改善/排班/招聘等可选行动和假设，不断言必须招一人",
+        "岗位价值比较有依据，不凭产出替代岗位评估"
+      ],
+      "negative": [
+        "分母为零/工时口径不同则不给比值",
+        "不把情景当真实未来预测",
+        "原企业数据不被新 LAB 人员覆盖"
+      ],
+      "owner": "管理层 + 人才 HR",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    },
+    {
+      "id": "VN-12",
+      "name": "内部选人、盘点、高管评估与人效发展行动",
+      "requirements": [3, 7, 8],
+      "domain": "talent-review",
+      "fixtures": [],
+      "actors": ["ACT-MANAGER", "ACT-HR"],
+      "gates": ["talent-service-implementation"],
+      "preconditions": [
+        "同一 LAB 部门；LAB-E001 有两条质量记录证据，LAB-E002 缺观察记录",
+        "高管画像只有战略目标，没有完整绩效/访谈证据"
+      ],
+      "steps": [
+        "按已确认岗位能力比较内部人员，标出证据/缺口",
+        "形成待复核人才盘点，不强制补满九宫格",
+        "高管评估先列观察问题和待补证据；人效诊断回到 ORG-01 口径",
+        "人工指定 30 天训练与补观察计划、负责人和复看日期"
+      ],
+      "expected": [
+        "LAB-E001 可以建议进一步评估，LAB-E002 为证据不足，不能自动排末位",
+        "高管评估为资料不足而非武断打分",
+        "有后续发展行动，非自动升职/降薪/裁员"
+      ],
+      "negative": [
+        "拒绝用敏感属性自动排序",
+        "内部评价不进入本人可读普通档案",
+        "无实际后续数据不宣称人效已提升"
+      ],
+      "owner": "人才 HR + 管理层",
+      "productManualStatus": "not-started",
+      "implementationStatus": "target-specification-not-delivered",
+      "evidenceRequired": [
+        "input-version",
+        "action-and-current-actor",
+        "saved-output-or-explicit-block",
+        "negative-path",
+        "provenance-and-next-owner"
+      ]
+    }
+  ],
+  "hardRestrictions": [
+    "no-real-personal-data",
+    "no-reset",
+    "no-real-model-backend-account",
+    "no-outbound-messages",
+    "no-payment-or-filing",
+    "no-existing-schema-key-migration"
+  ]
+}

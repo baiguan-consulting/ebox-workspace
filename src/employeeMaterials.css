@@ -1,0 +1,333 @@
+.em-panel {
+  overflow-wrap: anywhere;
+}
+.em-edit {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.em-panel label {
+  font-size: 12px;
+}
+.em-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 14px 0;
+  line-height: 1.8;
+}
+.em-check input {
+  flex: 0 0 auto;
+  margin-top: 4px;
+}
+.em-source {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  background: #f6f8fb;
+  padding: 14px;
+  font:
+    12px/1.8 "Be Vietnam Pro",
+    "Noto Sans SC",
+    sans-serif;
+  max-height: 330px;
+  overflow-y: auto;
+}
+.em-queue-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+.em-review {
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+  padding-top: 16px;
+}
+.em-batch {
+  border: 1px solid var(--line);
+  background: #f6f8fb;
+  padding: 14px;
+  margin-top: 18px;
+}
+.em-batch-field {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+.em-batch label,
+.em-batch-note {
+  display: grid;
+  gap: 8px;
+}
+.em-batch select,
+.em-batch textarea {
+  width: 100%;
+  min-width: 0;
+}
+.em-review > label {
+  display: block;
+  margin: 14px 0;
+}
+.em-fields {
+  display: grid;
+  gap: 0;
+  margin-top: 16px;
+}
+.em-field {
+  display: grid;
+  grid-template-columns: 110px 1fr 1fr;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  min-width: 0;
+}
+.em-field label,
+.em-field > .em-warning {
+  grid-column: 2 / -1;
+}
+.em-field > div {
+  min-width: 0;
+}
+.em-field small {
+  font-size: 11px;
+  color: #65748a;
+}
+.em-warning {
+  margin: 0;
+  color: #9b521d;
+  font-size: 12px;
+}
+.em-record {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+.em-lookup {
+  padding: 14px;
+  margin-bottom: 14px;
+  border: 1px solid var(--line);
+  background: #f6f8fb;
+}
+.em-lookup-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 12px;
+  align-items: end;
+}
+.em-lookup-fields label {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.em-lookup-fields input,
+.em-lookup-fields select {
+  width: 100%;
+  min-width: 0;
+}
+.em-lookup > [role="status"] {
+  margin-bottom: 0;
+  font-size: 12px;
+  color: #65748a;
+}
+.em-lookup-fields .button {
+  min-height: 40px;
+}
+.em-panel summary {
+  cursor: pointer;
+  line-height: 1.8;
+}
+.em-record dd {
+  margin-left: 0;
+  font-size: 12px;
+  padding: 5px 0 12px;
+}
+.em-version-comparison {
+  margin: 14px 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: #f8fafc;
+  overflow-wrap: anywhere;
+}
+.em-version-comparison > summary {
+  font-size: 12px;
+  font-weight: 600;
+}
+.em-comparison-id {
+  font:
+    11px/1.8 Consolas,
+    monospace;
+  overflow-wrap: anywhere;
+}
+.em-comparison-flags {
+  padding-left: 20px;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.em-comparison-change {
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+  padding-top: 12px;
+}
+.em-comparison-change h4 {
+  margin: 0 0 10px;
+  font-size: 12px;
+}
+.em-comparison-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+}
+.em-comparison-pair > div {
+  min-width: 0;
+}
+.em-comparison-pair span {
+  font-size: 11px;
+  color: #65748a;
+}
+.em-comparison-pair pre,
+.em-comparison-pair p {
+  margin: 7px 0 0;
+  padding: 10px;
+  background: #fff;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  font:
+    12px/1.8 "Be Vietnam Pro",
+    "Noto Sans SC",
+    sans-serif;
+  max-height: 240px;
+  overflow-y: auto;
+}
+.em-panel .button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.em-bridge {
+  overflow-wrap: anywhere;
+  scroll-margin-top: 20px;
+}
+.em-bridge label {
+  display: block;
+  font-size: 12px;
+}
+.em-bridge textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin-top: 8px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: #f6f8fb;
+  font:
+    12px/1.7 Consolas,
+    monospace;
+  resize: vertical;
+}
+.em-material-target:focus-visible,
+.em-bridge:focus-visible {
+  outline: 2px solid var(--accent, #3564ce);
+  outline-offset: 3px;
+}
+.em-batch-overview {
+  padding: 14px;
+  margin: 16px 0;
+  border: 1px solid var(--line);
+  background: #f8fafc;
+  overflow-wrap: anywhere;
+}
+.em-batch-overview > summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+.em-batch-overview-list {
+  display: grid;
+  gap: 12px;
+}
+.em-batch-person {
+  padding: 12px;
+  background: #fff;
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.em-batch-person h4 {
+  margin: 0 0 12px;
+}
+.em-batch-counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+  gap: 12px;
+  margin: 0 0 12px;
+}
+.em-batch-counts dt,
+.em-batch-unavailable,
+.em-batch-person p {
+  font-size: 12px;
+  line-height: 1.8;
+}
+.em-batch-counts dd {
+  margin: 5px 0 0;
+  font:
+    600 17px/1.5 "Be Vietnam Pro",
+    "Noto Sans SC",
+    sans-serif;
+}
+.em-batch-archive-refs {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+.em-batch-archive-refs li {
+  display: grid;
+  gap: 5px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  min-width: 0;
+}
+.em-batch-archive-refs small {
+  font:
+    11px/1.8 Consolas,
+    monospace;
+  color: #65748a;
+  overflow-wrap: anywhere;
+}
+.em-batch-open {
+  justify-self: start;
+  max-width: 100%;
+  white-space: normal;
+}
+.em-archive-location {
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.em-record:focus-visible {
+  outline: 2px solid var(--accent, #3564ce);
+  outline-offset: 3px;
+}
+.em-record[data-archive-id] {
+  scroll-margin-top: 110px;
+}
+@media (max-width: 600px) {
+  .em-lookup-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .em-field {
+    grid-template-columns: 1fr;
+  }
+  .em-field label,
+  .em-field > .em-warning {
+    grid-column: 1;
+  }
+  .em-panel .k-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "source-project-read-only-check",
+  "manifest": "D:\\行政agent\\crossleaf-workspace\\output\\playwright\\acceptance-docs-source-integrity.json",
+  "count": 219,
+  "missing": [],
+  "added": [],
+  "changed": [],
+  "exclusions": [
+    "node_modules",
+    "dist",
+    "output",
+    ".playwright-cli",
+    "qa-v4",
+    ".git"
+  ],
+  "passed": true
+}

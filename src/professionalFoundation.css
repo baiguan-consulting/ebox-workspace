@@ -1,0 +1,48 @@
+.professional-service {
+  padding: 20px;
+  margin-bottom: 24px;
+  overflow-wrap: anywhere;
+}
+.professional-service h2 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+.professional-service h3,
+.professional-service > p,
+.professional-service > details {
+  margin: 12px 0;
+}
+.professional-service fieldset {
+  border: 0;
+  margin: 16px 0;
+  padding: 0;
+  min-width: 0;
+}
+.professional-service legend {
+  max-width: 100%;
+  white-space: normal;
+  margin-bottom: 12px;
+}
+.professional-service .form-field,
+.professional-service input,
+.professional-service select,
+.professional-service textarea {
+  min-width: 0;
+  max-width: 100%;
+}
+.professional-service select {
+  width: 100%;
+}
+.professional-service .modal-actions {
+  flex-wrap: wrap;
+  margin: 16px 0;
+  position: static;
+}
+.professional-service .modal-actions button {
+  white-space: normal;
+}
+@media (max-width: 600px) {
+  .professional-service {
+    padding: 16px;
+  }
+}

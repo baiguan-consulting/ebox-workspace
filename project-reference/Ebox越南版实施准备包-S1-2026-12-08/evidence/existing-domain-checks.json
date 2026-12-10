@@ -1,0 +1,81 @@
+{
+  "type": "existing-domain-pure-function-fixture-compatibility-only",
+  "checks": 17,
+  "passed": 17,
+  "failed": 0,
+  "browserUsed": false,
+  "businessStorageReadOrWritten": false,
+  "fullApplicationBaselineRerun": false,
+  "newFunctionalityImplemented": false,
+  "professionalLegalValidation": false,
+  "results": [
+    {
+      "name": "existing employee snapshot binding",
+      "passed": true
+    },
+    {
+      "name": "bus text uses existing welfare category rule",
+      "passed": true
+    },
+    {
+      "name": "private bus file refused by existing K1 sensitive filter",
+      "passed": true
+    },
+    {
+      "name": "resume retains source date while identifying current synthetic employee",
+      "passed": true
+    },
+    {
+      "name": "existing matcher and conflict rule do not silently change main record",
+      "passed": true
+    },
+    {
+      "name": "registration fixture matches existing birth and department",
+      "passed": true
+    },
+    {
+      "name": "mixed-person document rejected by existing K2 parser",
+      "passed": true
+    },
+    {
+      "name": "wrong employee match rejected",
+      "passed": true
+    },
+    {
+      "name": "contract archive can be constructed purely in memory through original command",
+      "passed": true
+    },
+    {
+      "name": "existing HR and self share rules retain current behavior",
+      "passed": true
+    },
+    {
+      "name": "manager and successor still cannot read K2",
+      "passed": true
+    },
+    {
+      "name": "withdrawal removes own reading but preserves original archive history",
+      "passed": true
+    },
+    {
+      "name": "intake permissions retain original four roles",
+      "passed": true
+    },
+    {
+      "name": "bus fixture goes through existing pure K1 source and draft commands",
+      "passed": true
+    },
+    {
+      "name": "original independent publish enables limited existing keyword retrieval",
+      "passed": true
+    },
+    {
+      "name": "expired or withdrawn knowledge no longer appears in existing reader lookup",
+      "passed": true
+    },
+    {
+      "name": "original sample employee facts remain byte-equivalent in memory",
+      "passed": true
+    }
+  ]
+}

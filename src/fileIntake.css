@@ -1,0 +1,194 @@
+.fi-router {
+  margin-bottom: 24px;
+}
+.fi-unified {
+  padding: 24px;
+  margin-bottom: 20px;
+}
+.fi-unified h2 {
+  margin: 0 0 12px;
+}
+.fi-unified p {
+  color: var(--e-sub);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.fi-unified-drop {
+  margin-top: 16px;
+}
+.fi-pending {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+.fi-pending li {
+  padding: 16px 0;
+  border-top: 1px solid var(--e-line);
+  overflow-wrap: anywhere;
+}
+.fi-pending-actions {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.fi-pending-actions label {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+}
+.fi-pending-actions select {
+  min-height: 38px;
+  max-width: 100%;
+}
+.fi-delivery-note {
+  padding: 16px;
+  border: 1px solid var(--e-line);
+  background: var(--e-wash);
+  display: grid;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+.fi-delivery-note p {
+  margin: 0;
+}
+.fi-delivery-note .button {
+  justify-self: start;
+}
+@media (max-width: 600px) {
+  .fi-unified {
+    padding: 16px;
+  }
+  .fi-pending-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .fi-pending .button {
+    white-space: normal;
+  }
+}
+.fi-chooser {
+  padding: 24px;
+}
+.fi-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.fi-eyebrow {
+  color: var(--e-sub);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+.fi-heading h2,
+.fi-roster h2 {
+  margin: 8px 0;
+  font-size: 20px;
+  color: var(--e-ink);
+}
+.fi-intro,
+.fi-roster p {
+  color: var(--e-sub);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.fi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+.fi-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  min-width: 0;
+  padding: 20px;
+  text-align: start;
+  border: 1px solid var(--e-line);
+  border-radius: 12px;
+  background: linear-gradient(150deg, var(--e-paper), var(--e-wash));
+  color: var(--e-ink);
+  font: inherit;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.fi-card-top {
+  display: flex;
+  justify-content: space-between;
+  color: var(--e-sub);
+  font-size: 11px;
+}
+.fi-card strong {
+  font-size: 16px;
+}
+.fi-description {
+  flex: 1;
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--e-sub);
+}
+.fi-format {
+  font-size: 11px;
+  font-weight: 650;
+}
+.fi-access {
+  border-top: 1px solid var(--e-line);
+  padding-top: 12px;
+  font-size: 11px;
+  color: var(--e-sub);
+}
+.fi-card[aria-pressed="true"] {
+  border-color: var(--e-blue);
+  background: var(--e-bluewash);
+  box-shadow: inset 0 0 0 1px var(--e-blue);
+}
+.fi-card:not(:disabled):hover {
+  border-color: var(--e-blue);
+}
+.fi-card:disabled {
+  cursor: not-allowed;
+  background: var(--e-wash);
+}
+.fi-card:focus-visible {
+  outline: 3px solid var(--e-blue);
+  outline-offset: 3px;
+}
+.fi-boundary,
+.fi-drop-note {
+  font-size: 12px;
+  color: var(--e-sub);
+  line-height: 1.8;
+  margin: 12px 0 0;
+}
+.fi-drop-note {
+  color: var(--e-blue);
+}
+.fi-destination {
+  margin-top: 20px;
+}
+.fi-chooser:focus,
+.fi-destination:focus {
+  outline: 2px solid var(--e-blue);
+  outline-offset: 4px;
+}
+.fi-roster {
+  padding: 24px;
+}
+@media (max-width: 850px) {
+  .fi-grid {
+    grid-template-columns: 1fr;
+  }
+  .fi-chooser,
+  .fi-roster {
+    padding: 18px;
+  }
+  .fi-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,63 @@
+.talent-service {
+  padding: 20px;
+  margin-top: 24px;
+  min-width: 0;
+}
+.talent-service fieldset,
+.talent-draft {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  min-width: 0;
+}
+.talent-service label {
+  display: block;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.talent-service input:not([type="checkbox"]),
+.talent-service select,
+.talent-service textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin-top: 6px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: inherit;
+  background: var(--paper);
+  font: inherit;
+}
+.talent-service input[type="checkbox"] {
+  margin-right: 8px;
+}
+.talent-service .button {
+  margin: 6px 8px 6px 0;
+  white-space: normal;
+  max-width: 100%;
+}
+.talent-service p {
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+.talent-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 16px;
+}
+.talent-actions {
+  display: flex;
+  flex-wrap: wrap;
+}
+@media (max-width: 600px) {
+  .talent-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .talent-service fieldset,
+  .talent-draft {
+    padding: 10px;
+  }
+}

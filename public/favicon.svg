@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect
+    x="2"
+    y="2"
+    width="44"
+    height="44"
+    rx="8"
+    fill="#fff"
+    stroke="#1b2028"
+    stroke-width="2"
+  />
+  <path
+    d="M31 13H17v22h14M18 24h11"
+    fill="none"
+    stroke="#1b2028"
+    stroke-width="3.5"
+    stroke-linecap="square"
+  />
+</svg>

@@ -1,0 +1,63 @@
+{
+  "type": "fixture-and-specification-consistency-not-product-acceptance",
+  "checks": 13,
+  "passed": 13,
+  "failed": 0,
+  "productManualAcceptance": "not-started",
+  "professionalRulesVerified": false,
+  "baselineApplicationTestsRerun": false,
+  "results": [
+    {
+      "name": "12 unique golden scenario identifiers",
+      "passed": true
+    },
+    {
+      "name": "all eight requirements traced",
+      "passed": true
+    },
+    {
+      "name": "all scenarios have actionable inputs steps outputs negatives and pending manual status",
+      "passed": true
+    },
+    {
+      "name": "synthetic-only and no external execution or auto import",
+      "passed": true
+    },
+    {
+      "name": "file names hashes bytes UTF-8 and small existing limits",
+      "passed": true
+    },
+    {
+      "name": "roles are not silently added to original runtime",
+      "passed": true
+    },
+    {
+      "name": "14 permission assertions refer to scenarios and subjects but claim no implementation pass",
+      "passed": true
+    },
+    {
+      "name": "seven professional gates cannot be mistaken for verified production rules",
+      "passed": true
+    },
+    {
+      "name": "independent integer arithmetic oracle not a legal payroll answer",
+      "passed": true
+    },
+    {
+      "name": "Vietnam legal payroll without required rules is explicitly blocked",
+      "passed": true
+    },
+    {
+      "name": "organization scenario oracle and zero denominator gate",
+      "passed": true
+    },
+    {
+      "name": "Vietnam and China time conversion expectation",
+      "passed": true
+    },
+    {
+      "name": "original source tree unchanged including no unknown source additions",
+      "passed": true
+    }
+  ]
+}
