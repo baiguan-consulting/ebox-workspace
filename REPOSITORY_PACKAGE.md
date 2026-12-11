@@ -7,8 +7,9 @@ or a migration of user business data.
 
 - Original application source, tests, dependencies lockfile and static assets.
 - Synthetic samples, experience guides, project progress, architecture and QA history.
-- `project-reference/`: the agreed Vietnam implementation roadmap and S1
-  preparation package, copied without changing their original contents.
+- `project-reference/`: the agreed Vietnam implementation roadmap, S1
+  preparation package, product PRD, and technical implementation plan, copied
+  without changing their original contents.
 
 ## Intentionally excluded
 
